@@ -1,7 +1,7 @@
 # Puff starter, your cloud on your laptop
 
 Your AWS for this course is **Floci**, a local AWS emulator. Same AWS CLI, same APIs, runs in Docker.
-Full guide: https://ricoleabricot.github.io/puff/setup/
+Full guide: https://puff.ricoleabricot.fr/setup/
 
 ## Run it
 
