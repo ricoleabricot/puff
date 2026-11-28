@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "puff",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    { "pattern": "puff.ricoleabricot.fr", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,11 @@
+# Not part of the public site
+.git
+.gitignore
+.assetsignore
+.DS_Store
+node_modules
+.wrangler
+wrangler.jsonc
+README.md
+GAMES-BRIEF.md
+/starter/.devcontainer
